@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  --ink: #142c2b;
+  --paper: #f4f8f5;
+  --accent: #155f54;
+  --line: #adc5ba;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: linear-gradient(135deg, #dcece3, var(--paper) 55%);
+  min-height: 100vh;
+  font: 1.125rem/1.65 Georgia, Cambria, serif;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 9vw, 6rem) 1.25rem 3rem;
+}
+
+h1, h2, nav, .label, .draft {
+  font-family: "Avenir Next", "Trebuchet MS", sans-serif;
+}
+
+h1 {
+  margin: 0.35em 0;
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+
+h2 { margin-top: 1.8em; font-size: 1.25rem; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+nav { display: flex; flex-wrap: wrap; gap: 0.6rem 1.35rem; font-size: 1rem; }
+.label { font-size: 0.95rem; color: var(--accent); }
+.draft { border-left: 3px solid var(--line); padding-left: 1rem; font-size: 1rem; }
+.app-listing { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1rem; }
+.app-listing h2 { margin: 0.25em 0; font-size: 1.8rem; }
